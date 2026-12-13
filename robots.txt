@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://andrevillarreal-fotografia.vercel.app/sitemap.xml
