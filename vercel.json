@@ -1,4 +1,6 @@
 {
+  "buildCommand": "sh build.sh",
+  "outputDirectory": "dist",
   "headers": [
     { "source": "/(img|vid)/(.*)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }] }
   ]
